@@ -23,4 +23,6 @@ It aliases the corresponding PSR-17 interfaces to those classes.
 
 ## Boundary
 
-This package only provides concrete PSR factories. Use `componenta/http-psr` for server request creator wiring.
+Each PSR-17 alias resolves to its registered Slim factory. The returned messages and streams follow Slim's native behavior. A stream created from a resource shares its cursor and can return the still-open resource via `detach()`.
+
+Use `componenta/http-psr` for server request creator wiring.
